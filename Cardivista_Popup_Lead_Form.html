@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardivista | Cardiac Diabetic PCD Pharma Franchise Company in India</title>
+<meta name="description" content="Cardivista is a WHO-GMP certified Cardiac Diabetic PCD Pharma Franchise Company supplying cardiac, diabetic and nutritional formulations to clinics, pharmacies, hospitals and franchise partners across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F2F3EF;
+    --paper-dim:#E9EBE5;
+    --ink:#14181C;
+    --navy-900:#0E1826;
+    --navy-800:#182740;
+    --navy-700:#243A5C;
+    --crimson-500:#C23B3B;
+    --crimson-600:#A32F2F;
+    --amber-400:#D79A3D;
+    --amber-100:#F7E9D2;
+    --muted:#5C6570;
+    --line:rgba(14,24,38,0.1);
+    --white:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Manrope',Arial,sans-serif;
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;letter-spacing:-0.01em;color:var(--navy-900);}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  a{text-decoration:none;color:inherit;cursor:pointer;}
+  a.kw{color:var(--crimson-600);text-decoration:underline;text-decoration-color:rgba(194,59,59,0.35);text-underline-offset:3px;transition:color .25s ease,text-decoration-color .25s ease;}
+  a.kw:hover{color:var(--amber-400);text-decoration-color:var(--amber-400);}
+  section[id]{scroll-margin-top:96px;}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 32px;position:relative;z-index:1;}
+  @media(max-width:640px){.wrap{padding:0 20px;}}
+
+  /* ---- Signature: the vital line divider ---- */
+  .vital-divider{width:100%;height:34px;overflow:hidden;position:relative;opacity:.55;}
+  .vital-divider svg{width:200%;height:100%;animation:vital-scroll 14s linear infinite;}
+  @keyframes vital-scroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media(prefers-reduced-motion: reduce){.vital-divider svg{animation:none;}}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(242,243,239,0.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:80px;}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Instrument Serif',serif;font-size:24px;color:var(--navy-900);}
+  .logo svg{flex-shrink:0;}
+  .nav-links{display:flex;align-items:center;gap:30px;}
+  .nav-links a{font-size:14px;font-weight:600;color:var(--navy-800);transition:color .25s ease;}
+  .nav-links a:hover{color:var(--crimson-600);}
+  @media(max-width:760px){.nav-links a:not(.nav-cta){display:none;}}
+  .nav-cta{background:var(--crimson-500);color:#fff !important;padding:11px 22px;border-radius:8px;font-size:14px;font-weight:700;transition:background .3s ease,transform .3s ease;}
+  .nav-cta:hover{background:var(--navy-900);transform:translateY(-2px);}
+
+  /* ---- Hero ---- */
+  .hero{position:relative;padding:80px 0 0;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr 0.95fr;gap:56px;align-items:center;padding-bottom:70px;}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding-bottom:44px;}}
+  .eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:'JetBrains Mono',monospace;font-size:11.5px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--crimson-600);background:var(--amber-100);border:1px solid rgba(194,59,59,0.2);padding:7px 14px;border-radius:6px;margin-bottom:24px;}
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--crimson-500);animation:blip 1.6s ease-in-out infinite;}
+  @keyframes blip{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.35;transform:scale(.8);}}
+  .hero h1{font-size:clamp(38px,5.4vw,60px);line-height:1.06;margin-bottom:22px;}
+  .hero h1 em{font-style:italic;color:var(--crimson-500);}
+  .hero p{font-size:17px;color:var(--muted);max-width:480px;margin-bottom:34px;}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn-primary{background:var(--navy-900);color:#fff !important;padding:15px 28px;border-radius:8px;font-weight:700;font-size:14.5px;display:inline-flex;align-items:center;gap:9px;transition:transform .3s cubic-bezier(.4,0,.2,1),box-shadow .3s ease,background .3s ease;}
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 30px rgba(14,24,38,0.25);background:var(--crimson-500);}
+  .btn-ghost{border:1.5px solid var(--line);padding:15px 28px;border-radius:8px;font-weight:700;font-size:14.5px;color:var(--navy-900) !important;transition:border-color .3s ease,background .3s ease,transform .3s ease;}
+  .btn-ghost:hover{border-color:var(--crimson-500);background:var(--amber-100);transform:translateY(-2px);}
+
+  /* ---- Monitor visual ---- */
+  .monitor{background:var(--navy-900);border-radius:20px;padding:30px 26px;box-shadow:0 30px 60px rgba(14,24,38,0.28);position:relative;overflow:hidden;}
+  .monitor-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;}
+  .monitor-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,0.5);text-transform:uppercase;}
+  .monitor-live{display:flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--amber-400);}
+  .monitor-live .lv-dot{width:6px;height:6px;border-radius:50%;background:var(--amber-400);animation:blip 1.6s ease-in-out infinite;}
+  .ecg-wrap{width:100%;height:150px;position:relative;}
+  .ecg-wrap svg{width:100%;height:100%;}
+  .ecg-path{fill:none;stroke:var(--crimson-500);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw-ecg 3.4s ease-in-out infinite;}
+  @keyframes draw-ecg{0%{stroke-dashoffset:1400;}60%{stroke-dashoffset:0;}100%{stroke-dashoffset:-1400;}}
+  .monitor-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.1);}
+  .m-stat b{display:block;font-family:'JetBrains Mono',monospace;font-size:22px;color:#fff;}
+  .m-stat span{font-size:10.5px;color:rgba(255,255,255,0.5);letter-spacing:.03em;text-transform:uppercase;}
+  @media(prefers-reduced-motion: reduce){.ecg-path{animation:none;stroke-dashoffset:0;}}
+
+  section.block{padding:96px 0;position:relative;}
+  .section-head{max-width:600px;margin:0 auto 54px;text-align:center;}
+  .section-head h2{font-size:clamp(30px,3.6vw,40px);margin-bottom:14px;}
+  .section-head p{color:var(--muted);font-size:16px;}
+
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1);}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---- About ---- */
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;align-items:center;}
+  @media(max-width:900px){.about-grid{grid-template-columns:1fr;}}
+  .about h2{font-size:clamp(28px,3.4vw,36px);margin-bottom:18px;}
+  .about p{color:var(--muted);margin-bottom:15px;font-size:15.5px;}
+  .checklist{list-style:none;margin-top:22px;}
+  .checklist li{display:flex;gap:11px;align-items:flex-start;margin-bottom:12px;font-size:14.5px;}
+  .checklist svg{flex-shrink:0;margin-top:2px;}
+  .stat-block{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:34px;}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;}
+  .stat-grid b{display:block;font-family:'Instrument Serif',serif;font-size:36px;color:var(--navy-900);}
+  .stat-grid span{font-size:12.5px;color:var(--muted);}
+
+  /* ---- Categories ---- */
+  .cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  @media(max-width:820px){.cat-grid{grid-template-columns:1fr;}}
+  .cat-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:34px 28px;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s ease,border-color .35s ease;}
+  .cat-card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(14,24,38,0.1);border-color:transparent;}
+  .cat-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:20px;}
+  .cat-card h3{font-size:21px;margin-bottom:10px;}
+  .cat-card p{color:var(--muted);font-size:14.5px;margin-bottom:16px;}
+  .cat-card .tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;padding:5px 12px;border-radius:6px;}
+
+  /* ---- Blog ---- */
+  .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  @media(max-width:820px){.blog-grid{grid-template-columns:1fr;}}
+  .blog-card{display:block;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s ease;}
+  .blog-card:hover{transform:translateY(-5px);box-shadow:0 20px 36px rgba(14,24,38,0.09);}
+  .blog-date{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--crimson-600);text-transform:uppercase;letter-spacing:.04em;}
+  .blog-card h4{font-family:'Instrument Serif',serif;font-size:19px;margin:10px 0 12px;color:var(--navy-900);}
+  .blog-link{font-size:13px;font-weight:700;color:var(--navy-800);display:inline-flex;align-items:center;gap:5px;}
+  .blog-card:hover .blog-link{color:var(--crimson-600);}
+  .blog-status{text-align:center;font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--muted);margin-top:-30px;margin-bottom:36px;}
+
+  /* ---- Why ---- */
+  .why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
+  @media(max-width:760px){.why-grid{grid-template-columns:1fr;}}
+  .why-card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;gap:16px;}
+  .why-icon{width:42px;height:42px;border-radius:10px;background:var(--amber-100);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .why-card h4{font-size:16.5px;margin-bottom:6px;color:var(--navy-900);font-weight:700;font-family:'Manrope',sans-serif;}
+  .why-card p{color:var(--muted);font-size:14px;}
+
+  /* ---- FAQ ---- */
+  .faq{background:var(--paper-dim);}
+  .faq-list{max-width:740px;margin:0 auto;}
+  .faq-item{background:var(--white);border:1px solid var(--line);border-left:3px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:border-color .3s ease,box-shadow .3s ease;}
+  .faq-item.open{border-left-color:var(--crimson-500);box-shadow:0 14px 30px rgba(14,24,38,0.07);}
+  .faq-q{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;cursor:pointer;user-select:none;}
+  .faq-q h4{font-family:'Manrope',sans-serif;font-weight:700;font-size:15.5px;color:var(--navy-900);}
+  .faq-icon{width:26px;height:26px;border-radius:6px;background:var(--paper-dim);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:transform .4s cubic-bezier(.4,0,.2,1),background .3s ease;}
+  .faq-item.open .faq-icon{transform:rotate(45deg);background:var(--crimson-500);}
+  .faq-item.open .faq-icon svg{stroke:#fff;}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .45s cubic-bezier(.4,0,.2,1);}
+  .faq-a-inner{padding:0 24px 22px;color:var(--muted);font-size:14.5px;max-width:600px;}
+
+  /* ---- Lead form ---- */
+  .form-wrap{background:var(--navy-900);border-radius:24px;padding:56px;position:relative;overflow:hidden;}
+  @media(max-width:640px){.form-wrap{padding:32px 22px;}}
+  .form-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:50px;position:relative;}
+  @media(max-width:860px){.form-grid{grid-template-columns:1fr;}}
+  .form-intro h2{color:#fff;font-size:clamp(26px,3.2vw,32px);margin-bottom:14px;}
+  .form-intro p{color:rgba(255,255,255,0.6);font-size:15px;margin-bottom:26px;}
+  .form-intro .contact-line{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.75);font-size:14px;margin-bottom:12px;}
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  @media(max-width:520px){.field-row{grid-template-columns:1fr;}}
+  .field{margin-bottom:14px;}
+  .field label{display:block;font-size:12px;font-weight:600;color:rgba(255,255,255,0.55);margin-bottom:7px;text-transform:uppercase;letter-spacing:.03em;}
+  .field input,.field select,.field textarea{
+    width:100%;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.14);border-radius:8px;
+    padding:13px 14px;color:#fff;font-family:'Manrope',sans-serif;font-size:14.5px;transition:border-color .25s ease,background .25s ease;
+  }
+  .field select option{color:#111;}
+  .field input::placeholder,.field textarea::placeholder{color:rgba(255,255,255,0.32);}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--crimson-500);background:rgba(255,255,255,0.09);}
+  .field textarea{resize:vertical;min-height:88px;}
+  .submit-btn{width:100%;background:var(--crimson-500);color:#fff;border:none;padding:15px;border-radius:8px;font-family:'Manrope',sans-serif;font-weight:700;font-size:14.5px;cursor:pointer;transition:background .3s ease,transform .3s ease;margin-top:6px;}
+  .submit-btn:hover{background:var(--amber-400);transform:translateY(-2px);}
+  .submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none;}
+  .form-note{font-size:11.5px;color:rgba(255,255,255,0.35);margin-top:12px;}
+  #enquiry-form,#form-success{transition:opacity .45s ease,transform .45s ease;}
+  #form-success{display:none;text-align:center;padding:40px 10px;}
+  #form-success .fs-icon{width:56px;height:56px;border-radius:50%;background:rgba(194,59,59,0.15);display:flex;align-items:center;justify-content:center;margin:0 auto 18px;}
+  #form-success h3{color:#fff;font-size:24px;margin-bottom:8px;}
+  #form-success p{color:rgba(255,255,255,0.6);font-size:14.5px;}
+  .fade-out{opacity:0;transform:translateY(10px);}
+
+  footer{padding:60px 0 30px;border-top:1px solid var(--line);}
+  .foot-grid{display:flex;justify-content:space-between;flex-wrap:wrap;gap:30px;padding-bottom:32px;border-bottom:1px solid var(--line);}
+  .foot-brand{max-width:320px;}
+  .foot-brand .logo{margin-bottom:14px;}
+  .foot-brand p{color:var(--muted);font-size:13.5px;}
+  .foot-col h5{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:14px;}
+  .foot-col a{display:block;font-size:14px;color:var(--navy-900) !important;margin-bottom:10px;transition:color .25s ease;}
+  .foot-col a:hover{color:var(--crimson-600) !important;}
+  .foot-bottom{display:flex;justify-content:space-between;padding-top:26px;font-size:12.5px;color:var(--muted);flex-wrap:wrap;gap:10px;}
+
+/* Popup Lead Form */
+.popup{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);backdrop-filter:blur(5px);justify-content:center;align-items:center;z-index:9999;padding:20px;}
+.popup-content{background:#fff;max-width:760px;width:100%;max-height:90vh;overflow:auto;border-radius:20px;position:relative;padding:20px;}
+.popup-close{position:absolute;right:18px;top:10px;font-size:34px;cursor:pointer;font-weight:bold;color:#333;}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
+        <circle cx="16" cy="16" r="14" stroke="#243A5C" stroke-width="1.5"/>
+        <path d="M6 16h4l2-6 4 12 2-9 2 3h6" stroke="#C23B3B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+      Cardivista
+    </div>
+    <div class="nav-links">
+      <a href="https://cardivista.com/about-us">About</a>
+      <a href="https://cardivista.com/diabetic-care">Products</a>
+      <a href="https://cardivista.com/blog">Blog</a>
+      <a class="nav-cta" href="#" id="openLeadTop">
+    Enquire Now
+</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span>WHO-GMP Certified &middot; PAN India Franchise</div>
+      <h1>Steady rhythm, <em>reliable supply.</em></h1>
+      <p>Cardivista is a <a class="kw" href="https://cardivista.com/" target="_blank" rel="noopener">Cardiac Diabetic PCD Pharma Franchise Company</a>, supplying WHO-GMP certified <a class="kw" href="https://cardivista.com/cardiac-care" target="_blank" rel="noopener">cardiac</a>, <a class="kw" href="https://cardivista.com/diabetic-care" target="_blank" rel="noopener">diabetic</a> and <a class="kw" href="https://cardivista.com/nutritional-supplements" target="_blank" rel="noopener">nutritional supplement</a> formulations to clinics, pharmacies, hospitals and franchise partners across India.</p>
+      <div class="btn-row">
+        <a class="btn-primary" href="https://cardivista.com/cardiac-care" target="_blank" rel="noopener">
+          Explore Products
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn-ghost" href="#" id="openLeadHero">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="monitor reveal">
+      <div class="monitor-top">
+        <span class="monitor-label mono">Franchise network status</span>
+        <span class="monitor-live"><span class="lv-dot"></span>ACTIVE</span>
+      </div>
+      <div class="ecg-wrap">
+        <svg viewBox="0 0 400 150" preserveAspectRatio="none">
+          <path class="ecg-path" d="M0,75 L60,75 L80,75 L95,30 L110,130 L125,50 L140,75 L200,75 L220,75 L235,30 L250,130 L265,50 L280,75 L400,75"/>
+        </svg>
+      </div>
+      <div class="monitor-stats">
+        <div class="m-stat"><b>15+</b><span>States Served</span></div>
+        <div class="m-stat"><b>29+</b><span>Product Range</span></div>
+        <div class="m-stat"><b>WHO</b><span>GMP Certified</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="vital-divider">
+    <svg viewBox="0 0 800 34" preserveAspectRatio="none">
+      <path d="M0,17 L100,17 L115,17 L128,4 L140,30 L152,10 L165,17 L400,17 L500,17 L515,17 L528,4 L540,30 L552,10 L565,17 L800,17" fill="none" stroke="#C23B3B" stroke-width="1.4"/>
+      <path d="M400,17 L500,17 L515,17 L528,4 L540,30 L552,10 L565,17 L800,17 L900,17 L915,17 L928,4 L940,30 L952,10 L965,17 L1200,17" fill="none" stroke="#C23B3B" stroke-width="1.4"/>
+    </svg>
+  </div>
+</section>
+
+<section class="block about" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="stat-block">
+        <div class="stat-grid">
+          <div><b>15+</b><span>States Served</span></div>
+          <div><b>29+</b><span>Product Range</span></div>
+          <div><b>WHO-GMP</b><span>Certified Manufacturing</span></div>
+          <div><b>DCGI</b><span>Approved Formulations</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="eyebrow"><span class="dot"></span>Our Story</div>
+      <h2>Built around chronic care, not a scattered basket</h2>
+      <p>Cardivista is a <a class="kw" href="https://cardivista.com/about-us" target="_blank" rel="noopener">Cardiac Diabetic PCD Pharma Franchise Company</a> focused on one thing: a dependable product range for two conditions that are very often managed together in the same patient.</p>
+      <p>Our range covers <a class="kw" href="https://cardivista.com/cardiac-care" target="_blank" rel="noopener">Cardiac Care</a>, <a class="kw" href="https://cardivista.com/diabetic-care" target="_blank" rel="noopener">Diabetic Care</a> and <a class="kw" href="https://cardivista.com/nutritional-supplements" target="_blank" rel="noopener">Nutritional Supplements</a> — every formulation manufactured under WHO-GMP compliant, DCGI-approved conditions, so franchise partners can represent it with confidence.</p>
+      <ul class="checklist">
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2.5"><circle cx="12" cy="12" r="10" opacity=".12" fill="#C23B3B" stroke="none"/><path d="M8 12l3 3 5-6"/></svg> Focused cardiac + diabetic portfolio</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2.5"><circle cx="12" cy="12" r="10" opacity=".12" fill="#C23B3B" stroke="none"/><path d="M8 12l3 3 5-6"/></svg> Consistent order fulfillment PAN India</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2.5"><circle cx="12" cy="12" r="10" opacity=".12" fill="#C23B3B" stroke="none"/><path d="M8 12l3 3 5-6"/></svg> Dedicated franchise partner support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="products" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="margin:0 auto 18px;width:max-content;"><span class="dot"></span>What We Offer</div>
+      <h2>A range built for co-managed conditions</h2>
+      <p>Three focused categories, each manufactured to the same certified standard.</p>
+    </div>
+    <div class="cat-grid">
+      <a class="cat-card reveal" href="https://cardivista.com/cardiac-care" target="_blank" rel="noopener">
+        <div class="cat-icon" style="background:var(--amber-100);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="1.8"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.6l-1-1a5.5 5.5 0 10-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 000-7.8z"/></svg>
+        </div>
+        <h3>Cardiac Care</h3>
+        <p>Lipid management, hypertension and BP management, and beta blocker cardio combinations.</p>
+        <span class="tag" style="background:var(--amber-100);color:#A32F2F;">Cardiac PCD Franchise</span>
+      </a>
+      <a class="cat-card reveal" href="https://cardivista.com/diabetic-care" target="_blank" rel="noopener">
+        <div class="cat-icon" style="background:var(--amber-100);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D79A3D" stroke-width="1.8"><path d="M12 2.5s6 7 6 11.5a6 6 0 11-12 0c0-4.5 6-11.5 6-11.5z"/></svg>
+        </div>
+        <h3>Diabetic Care</h3>
+        <p>DPP-4 inhibitor combinations, metformin-based therapy, and combination anti-diabetic tablets.</p>
+        <span class="tag" style="background:var(--amber-100);color:#A32F2F;">Diabetic PCD Franchise</span>
+      </a>
+      <a class="cat-card reveal" href="https://cardivista.com/nutritional-supplements" target="_blank" rel="noopener">
+        <div class="cat-icon" style="background:var(--amber-100);">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#243A5C" stroke-width="1.8"><path d="M12 22s-8-5-8-11a4 4 0 018-1 4 4 0 018 1c0 6-8 11-8 11z" opacity="0"/><ellipse cx="12" cy="12" rx="5" ry="9"/><path d="M7 12h10"/></svg>
+        </div>
+        <h3>Nutritional Supplements</h3>
+        <p>Heart and metabolic wellness supplements, plus insulin sensitivity support formulations.</p>
+        <span class="tag" style="background:var(--amber-100);color:#A32F2F;">Nutraceutical Range</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="blog">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="margin:0 auto 18px;width:max-content;"><span class="dot"></span>Latest Insights</div>
+      <h2>From the Cardivista blog</h2>
+      <p>Straight from our main site — updated as new posts go live.</p>
+    </div>
+    <div class="blog-status mono" id="blog-status">Loading latest posts…</div>
+    <div class="blog-grid" id="blog-grid"></div>
+  </div>
+</section>
+
+<section class="block" id="why" style="background:var(--paper-dim);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="margin:0 auto 18px;width:max-content;"><span class="dot"></span>Why Cardivista</div>
+      <h2>What franchise partners actually get</h2>
+    </div>
+    <div class="why-grid reveal">
+      <div class="why-card">
+        <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+        <div><h4>Certified Quality</h4><p>Every formulation manufactured under WHO-GMP compliant, DCGI-approved conditions.</p></div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><path d="M3 12h4l2-7 4 14 2-7 2 3h4"/></svg></div>
+        <div><h4>Dependable Supply</h4><p>Consistent order fulfillment and dispatch support across PAN India.</p></div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+        <div><h4>Franchise Support</h4><p>Clear product guidance and ongoing support through ordering and growth.</p></div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M4 9h16"/></svg></div>
+        <div><h4>Focused Portfolio</h4><p>29+ products across cardiac, diabetic and nutraceutical categories, not spread thin.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow" style="margin:0 auto 18px;width:max-content;"><span class="dot"></span>Got Questions</div>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>What is a Cardiac Diabetic PCD Pharma Franchise?</h4>
+          <div class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#14181C" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">A business model where Cardivista manufactures WHO-GMP certified cardiac and diabetic medicines, and franchise partners handle local marketing and distribution under our brand.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>Do you support bulk supply for clinics and hospitals?</h4>
+          <div class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#14181C" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes. Cardivista supports B2B healthcare supply requirements for clinics, hospitals, pharmacies and distributors, alongside our franchise network.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>What documents are needed to start a franchise?</h4>
+          <div class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#14181C" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Typically a valid drug license and GST registration. Our team will guide you through the specific documentation once you're ready to proceed.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <h4>Can I represent both cardiac and diabetic products together?</h4>
+          <div class="faq-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#14181C" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Yes — since the two conditions are frequently managed together in the same patient, most franchise partners represent both ranges alongside each other.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="leadPopup" class="popup"><div class="popup-content"><span class="popup-close">&times;</span>
+<section class="block" id="enquire">
+  <div class="wrap">
+    <div class="form-wrap reveal">
+      <div class="form-grid">
+        <div class="form-intro">
+          <h2>Start a conversation with our team</h2>
+          <p>Franchise enquiry, bulk requirement, or just want more product information — tell us what you need and we'll get back to you.</p>
+          <div class="contact-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            cardivistaa@gmail.com
+          </div>
+          <div class="contact-line">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8.1 9.7a16 16 0 006.2 6.2l1.2-1.2a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.7 2z"/></svg>
+            +91 98722 19010
+          </div>
+        </div>
+
+        <div style="position:relative;">
+          <form id="enquiry-form">
+            <div class="field-row">
+              <div class="field"><label>Full Name *</label><input type="text" name="name" placeholder="Your name" required></div>
+              <div class="field"><label>Phone Number *</label><input type="tel" name="phone" placeholder="+91" required></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label>Email Address *</label><input type="email" name="email" placeholder="you@example.com" required></div>
+              <div class="field"><label>City *</label><input type="text" name="city" placeholder="Your city" required></div>
+            </div>
+            <div class="field">
+              <label>Enquiry Type *</label>
+              <select name="enquiry_type" required>
+                <option value="" disabled selected>Select Enquiry Type</option>
+                <option value="PCD Franchise Enquiry">PCD Franchise Enquiry</option>
+                <option value="Clinic / Hospital Requirement">Clinic / Hospital Requirement</option>
+                <option value="Pharmacy Requirement">Pharmacy Requirement</option>
+                <option value="Product Information (Business Enquiries)">Product Information (Business Enquiries)</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="field"><label>Message</label><textarea
+    name="message"
+    placeholder="Tell us a bit more about your requirement…"
+    required>
+</textarea></div>
+            <button type="submit" class="submit-btn" id="submit-btn">Submit Enquiry</button>
+            <p class="form-note">Your enquiry is sent directly to our team at cardivistaa@gmail.com.</p>
+          </form>
+
+          <div id="form-success">
+            <div class="fs-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C23B3B" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <h3>Enquiry sent</h3>
+            <p>Thanks — our team will get back to you shortly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="14" stroke="#243A5C" stroke-width="1.5"/>
+            <path d="M6 16h4l2-6 4 12 2-9 2 3h6" stroke="#C23B3B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          Cardivista
+        </div>
+        <p>Cardiac Diabetic PCD Pharma Franchise Company committed to quality, compliance, and dependable franchise support across PAN India.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="mailto:cardivistaa@gmail.com">cardivistaa@gmail.com</a>
+        <a href="tel:+919872219010">+91 98722 19010</a>
+        <a href="https://cardivista.com/" target="_blank" rel="noopener">cardivista.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Cardivista. All rights reserved.</span>
+      <span>Plot No. 352, Industrial Area, Phase 1, Panchkula, Haryana</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // FAQ accordion
+  function toggleFaq(qEl){
+    const item = qEl.parentElement;
+    const ans = item.querySelector('.faq-a');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el=>{
+      el.classList.remove('open');
+      el.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!wasOpen){
+      item.classList.add('open');
+      ans.style.maxHeight = ans.scrollHeight + 'px';
+    }
+  }
+
+  // Blog: attempt live fetch from cardivista.com/blog, fall back to known posts
+  const fallbackPosts = [
+    {title:"How to Choose the Right Cardiac Diabetic PCD Company", date:"Aug 03, 2026", url:"https://cardivista.com/blog/how-to-choose-the-right-cardiac-diabetic-pcd-company"},
+    {title:"Cardiac vs Diabetic PCD Franchise — Should You Start With One or Both?", date:"Jul 27, 2026", url:"https://cardivista.com/blog/cardiac-vs-diabetic-pcd-franchise-should-you-start-with-one-or-both"},
+    {title:"What Is a Cardiac Diabetic PCD Pharma Franchise? A Complete Guide", date:"Jul 24, 2026", url:"https://cardivista.com/blog/what-is-a-cardiac-diabetic-pcd-pharma-franchise-a-complete-guide"}
+  ];
+
+  function renderPosts(posts, live){
+    const grid = document.getElementById('blog-grid');
+    const status = document.getElementById('blog-status');
+    grid.innerHTML = posts.map(p => `
+      <a class="blog-card" href="${p.url}" target="_blank" rel="noopener">
+        <span class="blog-date mono">${p.date}</span>
+        <h4>${p.title}</h4>
+        <span class="blog-link">Read on cardivista.com
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </span>
+      </a>`).join('');
+    status.textContent = live ? "Synced live from cardivista.com/blog" : "Showing latest known posts from cardivista.com/blog";
+  }
+
+  (async () => {
+    try {
+      const res = await fetch('https://cardivista.com/blog', {mode:'cors'});
+      if(!res.ok) throw new Error('fetch failed');
+      const html = await res.text();
+      const doc = new DOMParser().parseFromString(html, 'text/html');
+      const links = Array.from(doc.querySelectorAll('a[href*="/blog/"]')).filter(a => a.href.split('/blog/')[1]);
+      const seen = new Set();
+      const posts = [];
+      links.forEach(a => {
+        const title = a.textContent.trim().split('\n')[0];
+        if(title && title.length > 8 && !seen.has(a.href)){
+          seen.add(a.href);
+          posts.push({title, date:'', url:a.href});
+        }
+      });
+      if(posts.length >= 3){ renderPosts(posts.slice(0,3), true); }
+      else { throw new Error('not enough posts parsed'); }
+    } catch(err){
+      // Cross-origin fetch is blocked by most sites without CORS headers — fall back gracefully
+      renderPosts(fallbackPosts, false);
+    }
+  })();
+
+  // Lead form submit via FormSubmit.co (static-site email delivery, no backend required)
+  const form = document.getElementById('enquiry-form');
+  const submitBtn = document.getElementById('submit-btn');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+    const formData = new FormData(form);
+    formData.append('_subject', 'New Enquiry — Cardivista Web2 Landing Page');
+    formData.append('_captcha', 'false');
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/cardivistaa@gmail.com', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      });
+      if(!res.ok) throw new Error('Submit failed');
+      form.classList.add('fade-out');
+      setTimeout(()=>{
+        form.style.display='none';
+        document.getElementById('form-success').style.display='block';
+      }, 350);
+    } catch(err){
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Submit Enquiry';
+      alert('Something went wrong sending your enquiry. Please try again or email cardivistaa@gmail.com directly.');
+    }
+  });
+
+// Popup controls
+const popup=document.getElementById('leadPopup');
+function openLead(e){e.preventDefault();popup.style.display='flex';}
+document.getElementById('openLeadTop').addEventListener('click',openLead);
+document.getElementById('openLeadHero').addEventListener('click',openLead);
+document.querySelector('.popup-close').onclick=()=>popup.style.display='none';
+popup.addEventListener('click',e=>{if(e.target===popup)popup.style.display='none';});
+
+</script>
+
+</body>
+</html>
